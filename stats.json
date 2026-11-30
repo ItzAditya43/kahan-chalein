@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T18:09:00+00:00",
+ "updated": "2026-11-30T12:48:48+00:00",
  "since": "2026-11-24",
  "deadline": "2026-11-27T23:59:00+05:30",
- "visitors": 72,
- "events": 44,
+ "visitors": 76,
+ "events": 47,
  "daily": [
   {
    "day": "2026-11-24",
@@ -37,16 +37,16 @@
   },
   {
    "day": "2026-11-30",
-   "visitors": 0,
-   "events": 0
+   "visitors": 4,
+   "events": 3
   }
  ],
  "counts": {
   "tab_find": 6,
   "tab_group": 6,
-  "searches": 15,
+  "searches": 17,
+  "more": 2,
   "best_open": 5,
-  "more": 1,
   "hostel": 2,
   "split_open": 4,
   "near_me": 1,
@@ -59,16 +59,16 @@
  "city": {
   "blr": 7,
   "del": 6,
-  "amd": 2
+  "amd": 4
  },
  "vibe": {
-  "any": 10,
+  "any": 12,
   "beach": 2,
   "mountains": 3
  },
  "length": {
-  "2": 9,
-  "1": 5,
+  "2": 10,
+  "1": 6,
   "3": 1
  },
  "group_city": {
